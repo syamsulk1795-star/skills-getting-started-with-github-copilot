@@ -136,9 +136,24 @@ button:hover {
   display: none;
 }
 
-footer {
   text-align: center;
   margin-top: 30px;
   padding: 20px;
   color: #666;
+}
+
+/* Add styles for participants section */
+.participants-section {
+  margin-top: 10px;
+  background: #f7f7f7;
+  padding: 8px;
+  border-radius: 6px;
+}
+.participants-list {
+  margin: 6px 0 0 0;
+  padding-left: 18px;
+}
+.participants-list li {
+  font-size: 0.95em;
+  color: #333;
 }
